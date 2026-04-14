@@ -256,8 +256,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 - [Pandas Documentation](https://pandas.pydata.org/docs/)
 - [Scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
 - [Seaborn Tutorial](https://seaborn.pydata.org/tutorial.html)
-- [Customer Churn Prediction Best Practices](https://example.com)
 
 ---
 
-**Last Updated:** 2026 | **Status:** ✅ Active Development
+**Last Updated:** 2026
